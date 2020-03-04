@@ -1,6 +1,6 @@
 # Documentation
 
-## Theming
+## Theming & Skinning
 * [How it works](Theming)
 * [Global CSS variables](Theming)
 
