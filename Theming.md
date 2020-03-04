@@ -12,6 +12,8 @@
 | `--item-selected-color` | Selected items foreground color (text in a row in a DataGrid, text in a item in a List) |
 
 ## Shadows & Elevations
+Overlay automatically cycles elevation values between focused and non-focused Overlays
+
 | Name | Description |
 | - | - |
 | `--shadow-depth-0` | Almost flat  |
