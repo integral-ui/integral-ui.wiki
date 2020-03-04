@@ -1,8 +1,6 @@
-# Theming
+# Sample usage
 
-## Sample usage
-
-## Global CSS variables
+# Global CSS variables
 
 | Name | Description |
 | - | - |
