@@ -16,5 +16,5 @@ Overlay automatically cycles elevation values between focused and non-focused Ov
 
 | Name | Description |
 | - | - |
-| `--shadow-depth-0` | Almost flat  |
-| `--shadow-depth-1` | 10x higher than level 0 |
+| `--elevation-depth-0` | Almost flat  |
+| `--elevation-depth-1` | 10x higher than level 0 |
