@@ -1,20 +1,25 @@
-# Sample usage
+# Styling Integral UI Components
 
-# Global CSS variables
+## Philosophy
 
-## Colors
+Integral UI offers no opinions when it comes to the look and feel of the components.
+Our primary concern is the _behaviour_ of the components.
 
-| Name | Description |
-| - | - |
-| `--item-hover-bg` | Hover item background color (row in a DataGrid, item in a List) |
-| `--item-hover-color` | Hover item foreground color (text in row in a DataGrid, text in item in a List) |
-| `--item-selected-bg` | Selected items background color (row in a DataGrid, item in a List) |
-| `--item-selected-color` | Selected items foreground color (text in a row in a DataGrid, text in a item in a List) |
+Most of the time this means you have complete control over theming the style of these components. 
+However, sometimes a style declaration is required to allow the component to function. For example,
+the `<int-overlay>` component tail/arrow implementation requires a 1px border surrounding the entire 
+content. An implementer can only set that border color, they cannot remove it or change its width).
 
-## Shadows & Elevations
-Overlay automatically cycles elevation values between focused and non-focused Overlays
+## CSS custom properties
 
-| Name | Description |
-| - | - |
-| `--elevation-depth-0` | Almost flat  |
-| `--elevation-depth-1` | 10x higher than level 0 |
+The primary way to style the look and feel of any Integral UI component is through CSS custom properties 
+(CSS variables). Each component offers a different set of style hooks, exposed as CSS custom properties
+that start with the component name. For example: to style the `<int-tooltip>` background you write a rule 
+in your stylesheet such as:
+
+```CSS
+/* All <int-tooltip> elements will have a yellow background */
+int-tooltip {
+    --int-tooltip-background: #FFCC00
+}
+```
