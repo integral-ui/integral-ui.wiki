@@ -1,7 +1,6 @@
 # Documentation
 
 ## Theming & Skinning
-* [How it works](Theming)
-* [Global CSS variables](Theming)
+* [Approach](Theming)
 
 ## i18n
